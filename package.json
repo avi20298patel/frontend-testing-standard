@@ -1,0 +1,16 @@
+{
+    "name": "frontend-testing-standard",
+    "private": true,
+    "packageManager": "pnpm@10",
+    "scripts": {
+        "build": "turbo build",
+        "dev": "turbo dev",
+        "lint": "turbo lint",
+        "test": "turbo test",
+        "format": "prettier . --write"
+    },
+    "devDependencies": {
+        "turbo": "^2.0.0",
+        "prettier": "^3.0.0"
+    }
+}
