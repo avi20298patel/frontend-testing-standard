@@ -1,7 +1,7 @@
 {
     "name": "frontend-testing-standard",
     "private": true,
-    "packageManager": "pnpm@10",
+    "packageManager": "pnpm@10.33.3",
     "scripts": {
         "build": "turbo build",
         "dev": "turbo dev",
